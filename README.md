@@ -12,7 +12,7 @@ Au programme :
   - [Système Solaire Tellurique](https://www.youtube.com/shorts/sYfYKmOoaqA) ☀️🌑🌍🌔
   - [Système Solaire complet](https://www.youtube.com/shorts/yrT1f_S0L98) ☀️🌑🌍🌔🌟
 
-==================
+============================================================================
 
 Solvation on C++ of the N-Body problem on the Solar System case  ☀️🌑🌍🌔🌟.
 On the menu :
