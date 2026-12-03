@@ -14,7 +14,7 @@ Au programme :
 
 ============================================================================
 
-Solvation on C++ of the N-Body problem on the Solar System case  ☀️🌑🌍🌔🌟. 
+Solvation on C++ of the N-Body problem on the Solar System case  ☀️🌑🌍🌔🌟.   
 On the menu :
 - C++ object-oriented programming
 - Linear regression method (forward)
