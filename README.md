@@ -1,4 +1,4 @@
-# Résolution du problème à N-corps
+# Résolution du problème à N-corps / Solution of the N-Body problem
 Résolution sur C++ du problème à N-corps, dans le cas du système solaire  ☀️🌑🌍🌔🌟.  
 Au programme :
 - De la programmation orientée objet en C++
