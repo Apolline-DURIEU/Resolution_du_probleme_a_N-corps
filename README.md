@@ -21,8 +21,8 @@ On the menu :
 - Results analyse
 - Amazing videos
 
-#### The results are available here ⬇️ :
-- [Earth-Moon system](https://www.youtube.com/shorts/btxEOkuynxk) 🌎🌙
-- [Sun-Earth-Moon system](https://www.youtube.com/shorts/URlDpeuyAQc) ☀️🌎🌙
-- [Terrestrial system](https://www.youtube.com/shorts/sYfYKmOoaqA) ☀️🌑🌍🌔
-- [Complete solar system](https://www.youtube.com/shorts/yrT1f_S0L98) ☀️🌑🌍🌔🌟
+  #### The results are available here ⬇️ :
+  - [Earth-Moon system](https://www.youtube.com/shorts/btxEOkuynxk) 🌎🌙
+  - [Sun-Earth-Moon system](https://www.youtube.com/shorts/URlDpeuyAQc) ☀️🌎🌙
+  - [Terrestrial system](https://www.youtube.com/shorts/sYfYKmOoaqA) ☀️🌑🌍🌔
+  - [Complete solar system](https://www.youtube.com/shorts/yrT1f_S0L98) ☀️🌑🌍🌔🌟
